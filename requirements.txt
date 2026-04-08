@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+streamlit
+requests
+sqlmodel
+psycopg[binary]
+scikit-learn
+pandas
+numpy
+pillow
+mediapipe
+face_recognition
+python-multipart
+PyJWT
+bcrypt
+PyYAML
+python-dotenv
